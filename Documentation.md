@@ -5,6 +5,7 @@
 * Кондрашова Ольга Павловна (ИУ7-85Б)
 * Шестовских Николай Александрович (ИУ7-85Б)
 * Коротков Андрей Владимирович (ИУ7-85Б)
+<img src="https://github.com/sh-k-ls/lab-queue/blob/master/team-images/kuso4egdobra.JPG" width="100">
 
 ### Технологический стек
 * Front-end: HTML5, CSS3, TypeScript, Angular версии 11.2.1
