@@ -11,6 +11,7 @@
 * Back-end: TypeScript, NestJS + PostgreSQL
 * CodeStyle: TSLint
 * Инструмент для разработки: WebStorm, DataGrip
+* Баг-трекер: GitHub
 
 # ТЗ
 ## Цель работы
