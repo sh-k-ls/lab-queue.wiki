@@ -2,9 +2,12 @@
 ### Тема проекта: Веб-приложение по формированию электронной очереди для сдачи лабораторных работ (ЛР). 
 
 ### Команда разработчиков
-* Кондрашова Ольга Павловна (ИУ7-85Б)
-* Шестовских Николай Александрович (ИУ7-85Б)
-* Коротков Андрей Владимирович (ИУ7-85Б, email: akorotkov1234@yandex.ru)
+Кондрашова Ольга Павловна (ИУ7-85Б, email: ol.kondraschowa@gmail.com)   
+<img src="https://github.com/sh-k-ls/lab-queue/blob/master/team-images/oljakon.jpg" width="100">  
+ 
+Шестовских Николай Александрович (ИУ7-85Б)   
+
+Коротков Андрей Владимирович (ИУ7-85Б, email: akorotkov1234@yandex.ru)   
 <img src="https://github.com/sh-k-ls/lab-queue/blob/master/team-images/kuso4egdobra.JPG" width="100">
 
 ### Технологический стек
