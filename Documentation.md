@@ -7,8 +7,8 @@
 * Коротков Андрей Владимирович (ИУ7-85Б)
 
 ### Технологический стек
-* Front-end: Angular версии 11.2.1
-* Back-end: NestJS + PostgreSQL
+* Front-end: HTML5, CSS3, TypeScript, Angular версии 11.2.1
+* Back-end: TypeScript, NestJS + PostgreSQL
 * CodeStyle: TSLint
 * Инструмент для разработки: WebStorm, DataGrip
 
