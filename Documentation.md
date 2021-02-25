@@ -16,7 +16,7 @@
 * Front-end: HTML5, CSS3, TypeScript, Angular
 * Back-end: TypeScript, NestJS + PostgreSQL
 * CodeStyle: TSLint
-* Инструмент для разработки: WebStorm, DataGrip
+* Инструменты для разработки: WebStorm, DataGrip
 * Баг-трекер: GitHub
 
 # ТЗ
